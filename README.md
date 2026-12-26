@@ -5,15 +5,24 @@
   </picture>
 </p>
 
-Merhaba, ben Ensar. **SUBÜ Hendek MYO**'da Robotik ve Yapay Zeka okuyorum, lisede Bilişim okudum. Bir şeyin nasıl çalıştığını merak edince genelde onu sıfırdan yapmaya kalkıyorum. Aşağıdakiler böyle çıktı.
+Merhaba, ben Ensar. Sakarya Uygulamalı Bilimler Üniversitesi'nde **Robotik ve Yapay Zeka** okuyorum. Frontend, backend, yapay zekâ, robotik: merak ettiğimi sıfırdan yapıyorum.
 
 [LinkedIn](https://www.linkedin.com/in/ensar-gen%C3%A7-95b81b456/) | [Robotu canlı sür](https://ensargnc.github.io/cizgi-izleyen-robot/) | [Holdingi gez](https://claude.ai/artifact/175cp7zULVUEwhnRvpWYju)
+
+## Neler kullanıyorum?
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/yetenek-gece-tel.svg">
+  <source media="(max-width: 600px)" srcset="assets/yetenek-gunduz-tel.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/yetenek-gece.svg">
+  <img src="assets/yetenek-gunduz.svg" width="100%" alt="Yetenekler. Frontend: HTML %100, CSS %100, JavaScript %90, TypeScript %70, Three.js %80, Tailwind CSS %70. Backend ve mobil: Java %100, Node.js %80, C# / .NET %80, SQLite %80, Supabase %60, MongoDB %60. Yapay zekâ: Python %85, NumPy %80, Görüntü işleme %75. Robotik: Arduino %75, PLC (TIA Portal) %75, C / C++ %70. Çizim ve araçlar: SolidWorks %70, AutoCAD %70, Git / GitHub %75.">
+</picture>
 
 ## Genç Holding
 
 <a href="https://claude.ai/artifact/175cp7zULVUEwhnRvpWYju"><img src="assets/holding.jpg" width="100%" alt="Genç Holding'in yazılım katı: masalarında çalışan yapay zekâ çalışanları"></a>
 
-20 yapay zekâ çalışanı ve bir Genel Müdür, 7 katlı bir binada çalışıyor. İşi yazıyorsun, Müdür uygun kişiye veriyor, sonunda gerçek bir dosya çıkıyor: rapor, plan ya da site. Yapan ile kontrol eden ayrı, kontrol eden hiçbir dosyayı değiştiremiyor.
+Full-stack bir proje: önde Three.js ile 3D bina, arkada Node.js sunucusu. 20 yapay zekâ çalışanı ve bir Genel Müdür, 7 katlı bir binada çalışıyor. İşi yazıyorsun, Müdür uygun kişiye veriyor, sonunda gerçek bir dosya çıkıyor: rapor, plan ya da site. Yapan ile kontrol eden ayrı, kontrol eden hiçbir dosyayı değiştiremiyor.
 
 [Demoyu aç](https://claude.ai/artifact/175cp7zULVUEwhnRvpWYju), binada gez, arabaya bile binebilirsin. Demoda yapay zekâ bağlı değil, işler örnek.
 
@@ -49,15 +58,5 @@ Merhaba, ben Ensar. **SUBÜ Hendek MYO**'da Robotik ve Yapay Zeka okuyorum, lise
     </td>
   </tr>
 </table>
-
-## Neyi nerede kullandım?
-
-| Araç | Nerede? |
-|---|---|
-| **Python** | Sinir ağı, görüntü işleme |
-| **C# ve SQLite** | Kütüphane otomasyonu |
-| **JavaScript** | Robot simülasyonu, Genç Holding |
-| **Three.js ve Node.js** | Genç Holding'in 3D binası ve sunucusu |
-| **Atölye tarafı** | Siemens TIA Portal (PLC), Arduino, SolidWorks / AutoCAD, elektronik devreler |
 
 Projelerin kodunu yapay zekâ desteğiyle geliştiriyorum. Fikir, yönlendirme ve denemeler bana ait.
