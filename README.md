@@ -7,8 +7,6 @@
 
 Merhaba, ben Ensar. **SUBÜ Hendek MYO**'da Robotik ve Yapay Zeka okuyorum, lisede Bilişim okudum. Bir şeyin nasıl çalıştığını merak edince genelde onu sıfırdan yapmaya kalkıyorum. Aşağıdakiler böyle çıktı.
 
-**Staj arıyorum:** yazılım, PLC ve elektroniği birlikte kullanabileceğim bir yer.
-
 [LinkedIn](https://www.linkedin.com/in/ensar-gen%C3%A7-95b81b456/) | [Robotu canlı sür](https://ensargnc.github.io/cizgi-izleyen-robot/) | [Holdingi gez](https://claude.ai/artifact/175cp7zULVUEwhnRvpWYju)
 
 ## Genç Holding
