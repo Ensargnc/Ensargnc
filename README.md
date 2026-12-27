@@ -15,7 +15,7 @@ Merhaba, ben Ensar. Sakarya Uygulamalı Bilimler Üniversitesi'nde **Robotik ve 
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/yetenek-gece-tel.svg">
   <source media="(max-width: 600px)" srcset="assets/yetenek-gunduz-tel.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/yetenek-gece.svg">
-  <img src="assets/yetenek-gunduz.svg" width="100%" alt="Yetenekler. Frontend: HTML %100, CSS %100, JavaScript %90, TypeScript %70, Three.js %80, Tailwind CSS %70. Backend ve mobil: Java %100, Node.js %80, C# / .NET %80, SQLite %80, Supabase %60, MongoDB %60. Yapay zekâ: Python %85, NumPy %80, Görüntü işleme %75. Robotik: Arduino %75, PLC (TIA Portal) %75, C / C++ %70. Çizim ve araçlar: SolidWorks %70, AutoCAD %70, Git / GitHub %75.">
+  <img src="assets/yetenek-gunduz.svg" width="100%" alt="Yetenekler. Frontend: HTML %100, CSS %100, JavaScript %90, TypeScript %70, React %60, Three.js %80, Tailwind CSS %70. Backend ve mobil: Java %100, Node.js %80, C# / .NET %80, SQLite %80, Supabase %60, MongoDB %60. Yapay zekâ: Python %85, NumPy %80, Görüntü işleme %75. Robotik: Arduino %75, PLC (TIA Portal) %75, C / C++ %70. Çizim ve araçlar: SolidWorks %70, AutoCAD %70, Git / GitHub %75.">
 </picture>
 
 ## Genç Holding
@@ -25,6 +25,14 @@ Merhaba, ben Ensar. Sakarya Uygulamalı Bilimler Üniversitesi'nde **Robotik ve 
 Full-stack bir proje: önde Three.js ile 3D bina, arkada Node.js sunucusu. 20 yapay zekâ çalışanı ve bir Genel Müdür, 7 katlı bir binada çalışıyor. İşi yazıyorsun, Müdür uygun kişiye veriyor, sonunda gerçek bir dosya çıkıyor: rapor, plan ya da site. Yapan ile kontrol eden ayrı, kontrol eden hiçbir dosyayı değiştiremiyor.
 
 [Demoyu aç](https://claude.ai/artifact/175cp7zULVUEwhnRvpWYju), binada gez, arabaya bile binebilirsin. Demoda yapay zekâ bağlı değil, işler örnek.
+
+## Kimde Kaldı
+
+<a href="https://ensargnc.github.io/kimde-kaldi/"><img src="assets/kimde-kaldi.jpg" width="100%" alt="Kimde Kaldı sitesinin parça listesi: Arduino, mesafe sensörü ve diğer parçaların fotoğrafları, kaç tanesinin rafta olduğu"></a>
+
+Okul atölyesindeki parçaların kimde olduğunu takip eden site. Öğrenci parçayı ödünç alıyor ya da kutudaki QR kodu okutuyor, hoca kimde ne olduğunu ve gecikenleri tek ekranda görüyor. Stok ve yetki kurallarını veritabanı denetliyor. Sırada ESP32 ile çalışan kart okuyuculu kutu var: kodu hazır, devresi henüz kurulmadı.
+
+React, TypeScript, Tailwind CSS, Supabase | [Siteyi aç](https://ensargnc.github.io/kimde-kaldi/) | [Kodu](https://github.com/Ensargnc/kimde-kaldi)
 
 ## Diğer projeler
 
