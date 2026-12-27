@@ -34,6 +34,14 @@ Okul atölyesindeki parçaların kimde olduğunu takip eden site. Öğrenci par�
 
 React, TypeScript, Tailwind CSS, Supabase | [Siteyi aç](https://ensargnc.github.io/kimde-kaldi/) | [Kodu](https://github.com/Ensargnc/kimde-kaldi)
 
+## Sanal Robot Kol
+
+<a href="https://ensargnc.github.io/robot-kol/"><img src="assets/kol.gif" width="100%" alt="Beş eklemli robot kol masadaki kutuları renklerine göre raflara diziyor"></a>
+
+Kutuya tıklayınca robot kol eklem açılarını hesaplayıp onu alıyor ve kendi renginin rafına koyuyor. Elle de sürülüyor, gösterilen hareketi baştan yapıyor. Ters kinematik ve hareket hesabı hazır robot kütüphanesi olmadan yazıldı. Gerçek bir robotta denenmedi.
+
+TypeScript, Three.js, React | [Tarayıcıda dene](https://ensargnc.github.io/robot-kol/) | [Kodu](https://github.com/Ensargnc/robot-kol)
+
 ## Robot Kumandası
 
 <a href="https://ensargnc.github.io/robot-kumandasi/"><img src="assets/kumanda.gif" width="100%" alt="Sanal araba, masaya çizilen yolu kutulara çarpmadan izliyor"></a>
