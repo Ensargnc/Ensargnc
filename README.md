@@ -42,6 +42,14 @@ Arduino'lu bir arabayı süren Java uygulaması. Elle sürülüyor, engelden ken
 
 Java, libGDX, Android, Arduino | [Tarayıcıda sür](https://ensargnc.github.io/robot-kumandasi/) | [Kodu](https://github.com/Ensargnc/robot-kumandasi)
 
+## PLC Atölyesi
+
+<a href="https://ensargnc.github.io/plc-atolyesi/"><img src="assets/plc.gif" width="100%" alt="Solda dört katlı binada çalışan asansör, sağda onu süren PLC programının o an çalışan satırları"></a>
+
+Trafik ışığını ve asansörü süren iki PLC programı. Site, Siemens'in SCL dilinde yazılan programı satır satır çalıştırıyor ve o an hangi satırda olduğunu gösteriyor. Programlar şimdilik yalnızca sitede denendi, TIA Portal'da henüz derlenmedi.
+
+SCL, React, TypeScript | [Canlı izle](https://ensargnc.github.io/plc-atolyesi/) | [Kodu](https://github.com/Ensargnc/plc-atolyesi)
+
 ## Diğer projeler
 
 <table>
