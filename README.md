@@ -50,6 +50,14 @@ Trafik ışığını ve asansörü süren iki PLC programı. Site, Siemens'in SC
 
 SCL, React, TypeScript | [Canlı izle](https://ensargnc.github.io/plc-atolyesi/) | [Kodu](https://github.com/Ensargnc/plc-atolyesi)
 
+## Sera Paneli
+
+<a href="https://ensargnc.github.io/sera-paneli/"><img src="assets/sera.gif" width="100%" alt="Sulaması kapatılan serada domatesler soluyor, sulama açılınca toparlanıyor"></a>
+
+Kendi kendine havalanan, sulanan ve ısınan sanal bir sera. Sensör ölçümleri MongoDB'nin zaman serisi koleksiyonuna kaydoluyor, grafikler ve günlük özet oradan hesaplanıyor. Tanıtım sayfasında veritabanı yok, aynı sorgular tarayıcıda çalışıyor. Sensörler şimdilik sanal.
+
+MongoDB, Node.js, Express, React, TypeScript | [Tanıtımı aç](https://ensargnc.github.io/sera-paneli/) | [Kodu](https://github.com/Ensargnc/sera-paneli)
+
 ## Diğer projeler
 
 <table>
