@@ -34,6 +34,14 @@ Okul atölyesindeki parçaların kimde olduğunu takip eden site. Öğrenci par�
 
 React, TypeScript, Tailwind CSS, Supabase | [Siteyi aç](https://ensargnc.github.io/kimde-kaldi/) | [Kodu](https://github.com/Ensargnc/kimde-kaldi)
 
+## Robot Kumandası
+
+<a href="https://ensargnc.github.io/robot-kumandasi/"><img src="assets/kumanda.gif" width="100%" alt="Sanal araba, masaya çizilen yolu kutulara çarpmadan izliyor"></a>
+
+Arduino'lu bir arabayı süren Java uygulaması. Elle sürülüyor, engelden kendi kendine kaçıyor ya da çizilen yolu izliyor. Aynı kod hem tarayıcıda hem Android'de açılıyor. Şimdilik sanal arabayla çalışıyor: Bluetooth ve Arduino kodu hazır, gerçek arabada henüz denenmedi.
+
+Java, libGDX, Android, Arduino | [Tarayıcıda sür](https://ensargnc.github.io/robot-kumandasi/) | [Kodu](https://github.com/Ensargnc/robot-kumandasi)
+
 ## Diğer projeler
 
 <table>
