@@ -34,6 +34,22 @@ Okul atölyesindeki parçaların kimde olduğunu takip eden site. Öğrenci par�
 
 React, TypeScript, Tailwind CSS, Supabase | [Siteyi aç](https://ensargnc.github.io/kimde-kaldi/) | [Kodu](https://github.com/Ensargnc/kimde-kaldi)
 
+## Depo Robotları
+
+<a href="https://ensargnc.github.io/depo-robotlari/"><img src="assets/depo.gif" width="100%" alt="Eğik görünümlü depoda robotlar rafları paketleme masalarına taşıyor"></a>
+
+Yirmi robot sanal bir depoda raf taşıyor. Her robot yola çıkmadan önce yolunu ayırtıyor, sonrakiler o kareleri o anda kullanamıyor. Plan kapatılınca robotlar kısa sürede birbirini kilitliyor. Rafa tıklayınca sipariş veriliyor.
+
+TypeScript, React, Canvas | [Siteyi aç](https://ensargnc.github.io/depo-robotlari/) | [Kodu](https://github.com/Ensargnc/depo-robotlari)
+
+## CNC Atölyesi
+
+<a href="https://ensargnc.github.io/cnc-atolyesi/"><img src="assets/cnc.gif" width="100%" alt="Sanal freze tezgahı metal parçaya ENSAR yazısını kazıyor"></a>
+
+G-kod çalıştıran 3 boyutlu sanal freze. Program satır satır okunuyor, takım geçtikçe parçadan talaş kalkıyor. Takım parçaya hızlı girerse ya da dönmeden değerse alarm veriyor. İsim yazınca G-kodunu kendisi üretiyor. Gerçek bir tezgahta denenmedi.
+
+TypeScript, Three.js, GLSL, React | [Siteyi aç](https://ensargnc.github.io/cnc-atolyesi/) | [Kodu](https://github.com/Ensargnc/cnc-atolyesi)
+
 ## Sanal Robot Kol
 
 <a href="https://ensargnc.github.io/robot-kol/"><img src="assets/kol.gif" width="100%" alt="Beş eklemli robot kol masadaki kutuları renklerine göre raflara diziyor"></a>
@@ -42,33 +58,59 @@ Kutuya tıklayınca robot kol eklem açılarını hesaplayıp onu alıyor ve ken
 
 TypeScript, Three.js, React | [Tarayıcıda dene](https://ensargnc.github.io/robot-kol/) | [Kodu](https://github.com/Ensargnc/robot-kol)
 
-## Robot Kumandası
+## Robot Süpürge
 
-<a href="https://ensargnc.github.io/robot-kumandasi/"><img src="assets/kumanda.gif" width="100%" alt="Sanal araba, masaya çizilen yolu kutulara çarpmadan izliyor"></a>
+<a href="https://ensargnc.github.io/robot-supurge/"><img src="assets/supurge.gif" width="100%" alt="Solda gerçek ev, sağda robotun lazerle çıkardığı harita"></a>
 
-Arduino'lu bir arabayı süren Java uygulaması. Elle sürülüyor, engelden kendi kendine kaçıyor ya da çizilen yolu izliyor. Aynı kod hem tarayıcıda hem Android'de açılıyor. Şimdilik sanal arabayla çalışıyor: Bluetooth ve Arduino kodu hazır, gerçek arabada henüz denenmedi.
+Evi hiç bilmeden başlıyor. Lazerle haritasını çıkarıyor, sonra her yeri süpürüyor, pili azalınca istasyona dönüyor. Yere kutu konunca yolunu değiştiriyor. Gerçek bir süpürgede denenmedi.
 
-Java, libGDX, Android, Arduino | [Tarayıcıda sür](https://ensargnc.github.io/robot-kumandasi/) | [Kodu](https://github.com/Ensargnc/robot-kumandasi)
-
-## PLC Atölyesi
-
-<a href="https://ensargnc.github.io/plc-atolyesi/"><img src="assets/plc.gif" width="100%" alt="Solda dört katlı binada çalışan asansör, sağda onu süren PLC programının o an çalışan satırları"></a>
-
-Trafik ışığını ve asansörü süren iki PLC programı. Site, Siemens'in SCL dilinde yazılan programı satır satır çalıştırıyor ve o an hangi satırda olduğunu gösteriyor. Programlar şimdilik yalnızca sitede denendi, TIA Portal'da henüz derlenmedi.
-
-SCL, React, TypeScript | [Canlı izle](https://ensargnc.github.io/plc-atolyesi/) | [Kodu](https://github.com/Ensargnc/plc-atolyesi)
-
-## Sera Paneli
-
-<a href="https://ensargnc.github.io/sera-paneli/"><img src="assets/sera.gif" width="100%" alt="Sulaması kapatılan serada domatesler soluyor, sulama açılınca toparlanıyor"></a>
-
-Kendi kendine havalanan, sulanan ve ısınan sanal bir sera. Sensör ölçümleri MongoDB'nin zaman serisi koleksiyonuna kaydoluyor, grafikler ve günlük özet oradan hesaplanıyor. Tanıtım sayfasında veritabanı yok, aynı sorgular tarayıcıda çalışıyor. Sensörler şimdilik sanal.
-
-MongoDB, Node.js, Express, React, TypeScript | [Tanıtımı aç](https://ensargnc.github.io/sera-paneli/) | [Kodu](https://github.com/Ensargnc/sera-paneli)
+TypeScript, React, Canvas | [Siteyi aç](https://ensargnc.github.io/robot-supurge/) | [Kodu](https://github.com/Ensargnc/robot-supurge)
 
 ## Diğer projeler
 
 <table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Ensargnc/ogrenen-araba"><img src="assets/araba.gif" width="100%" alt="Kırk araba pistte sürmeyi öğreniyor"></a>
+      <h3><a href="https://github.com/Ensargnc/ogrenen-araba">Öğrenen araba</a></h3>
+      Kırk araba sürmeyi bilmeden başlıyor. En uzağa gidenlerin çocukları yarışa devam ediyor.<br><br>
+      TypeScript, sinir ağı, evrim | <a href="https://ensargnc.github.io/ogrenen-araba/">Canlı dene</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Ensargnc/robot-kumandasi"><img src="assets/kumanda.gif" width="100%" alt="Sanal araba, masaya çizilen yolu kutulara çarpmadan izliyor"></a>
+      <h3><a href="https://github.com/Ensargnc/robot-kumandasi">Robot kumandası</a></h3>
+      Arduino'lu bir arabayı süren uygulama. Şimdilik sanal arabayla çalışıyor, gerçeğinde denenmedi.<br><br>
+      Java, libGDX, Android | <a href="https://ensargnc.github.io/robot-kumandasi/">Canlı dene</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Ensargnc/kalite-bandi"><img src="assets/kalite.gif" width="100%" alt="Banttan geçen kurabiyeleri kamera ölçüp ayırıyor"></a>
+      <h3><a href="https://github.com/Ensargnc/kalite-bandi">Kalite Bandı</a></h3>
+      Kamera banttaki kurabiyeyi ölçüyor, bozuk olanı ayırıyor. Kurabiyeler de kamera da sanal.<br><br>
+      TypeScript, görüntü işleme | <a href="https://ensargnc.github.io/kalite-bandi/">Canlı dene</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Ensargnc/sera-paneli"><img src="assets/sera.gif" width="100%" alt="Sulaması kapatılan serada domatesler soluyor, sulama açılınca toparlanıyor"></a>
+      <h3><a href="https://github.com/Ensargnc/sera-paneli">Sera Paneli</a></h3>
+      Kendi kendine sulanan ve ısınan sanal sera. Ölçümler veritabanına kaydoluyor.<br><br>
+      MongoDB, Node.js, React | <a href="https://ensargnc.github.io/sera-paneli/">Canlı dene</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Ensargnc/plc-atolyesi"><img src="assets/plc.gif" width="100%" alt="Dört katlı binada çalışan asansör ve onu süren PLC programı"></a>
+      <h3><a href="https://github.com/Ensargnc/plc-atolyesi">PLC Atölyesi</a></h3>
+      Trafik ışığı ve asansör programları satır satır izleniyor. TIA Portal'da henüz derlenmedi.<br><br>
+      SCL, React, TypeScript | <a href="https://ensargnc.github.io/plc-atolyesi/">Canlı dene</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Ensargnc/devre-tahtasi"><img src="assets/devre.gif" width="100%" alt="Mantık kapılarından kurulu devre iki sayıyı topluyor"></a>
+      <h3><a href="https://github.com/Ensargnc/devre-tahtasi">Devre Tahtası</a></h3>
+      Mantık kapılarını kabloyla bağlayınca devre hemen çalışıyor. İçinde sekiz görev var.<br><br>
+      TypeScript, React, SVG | <a href="https://ensargnc.github.io/devre-tahtasi/">Canlı dene</a>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Ensargnc/cizgi-izleyen-robot"><img src="assets/robot.gif" width="100%" alt="Robot önce pistten çıkıyor, sonra PID ile turu tamamlıyor"></a>
@@ -99,4 +141,4 @@ MongoDB, Node.js, Express, React, TypeScript | [Tanıtımı aç](https://ensargn
   </tr>
 </table>
 
-Projelerin kodunu yapay zekâ desteğiyle geliştiriyorum. Fikir, yönlendirme ve denemeler bana ait.
+Projelerin kodunu yapay zekâ desteğiyle geliştiriyorum.
